@@ -5,7 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d1cc1568-7309-42e2-8a7d-428ff1ff5fff" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/github/workflows/deploy.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -64,15 +63,15 @@
       <recent name="C:\Users\josec\Documents\UPC - Cursos\IHC Teconologias Moviles\AcuAI\images" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\josec\Documents\UPC - Cursos\IHC Teconologias Moviles\AcuAI\public" />
       <recent name="C:\Users\josec\Documents\UPC - Cursos\IHC Teconologias Moviles\AcuAI" />
+      <recent name="C:\Users\josec\Documents\UPC - Cursos\IHC Teconologias Moviles\AcuAI\public" />
       <recent name="C:\Users\josec\Documents\UPC - Cursos\IHC Teconologias Moviles\AcuAI\images" />
       <recent name="C:\Users\josec\Documents\UPC - Cursos\IHC Teconologias Moviles\AcuAI\assets\Icon" />
       <recent name="C:\Users\josec\Documents\UPC - Cursos\IHC Teconologias Moviles\AcuAI\assets\scripts" />
     </key>
   </component>
   <component name="RunManager" selected="JavaScript Debug.index.html">
-    <configuration name="index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/AcuAI/public/index.html" useBuiltInWebServerPort="true">
+    <configuration name="index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/AcuAI/index.html" useBuiltInWebServerPort="true">
       <method v="2" />
     </configuration>
     <configuration name="login.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/AcuAI/pages/login.html" useBuiltInWebServerPort="true">
@@ -109,7 +108,7 @@
       <workItem from="1751071365192" duration="4000" />
       <workItem from="1751080325835" duration="62000" />
       <workItem from="1751336150390" duration="7591000" />
-      <workItem from="1751565749737" duration="15111000" />
+      <workItem from="1751565749737" duration="16027000" />
     </task>
     <servers />
   </component>
