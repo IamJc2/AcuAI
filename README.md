@@ -8,8 +8,6 @@ fomentando el ahorro y la sostenibilidad a través de alertas y reportes.
 ## Autores
 
 - José Daniel Cueto Mendez
-- Fabricio Grimaldo De La Cruz Jimenez
-- Dafne Ivonne Cabrera Beizaga
 
 ## Público Objetivo
 
@@ -23,7 +21,7 @@ El proyecto está dirigido a:
 - Alertas automáticas por uso excesivo de agua
 - Reportes detallados de consumo mensual
 - Recomendaciones para el ahorro de agua
-- Interfaz móvil sencilla, accesible y moderna
+- Interfaz sencilla, accesible y moderna
 - Landing page informativa
 
 ## Tecnologías utilizadas
